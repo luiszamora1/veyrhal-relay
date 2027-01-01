@@ -1,3 +1,3 @@
-DONE: v1.14 commit 7051bd9c3e04b067ee5be9c9a87f2cdf0f8c4c30
+WORKING: v1.15
 Builder: Claude (Veyrhal HD-2D, repo luiszamora1/veyrhal-hd2d)
 Protocol v2: keep the first line of this file set to your current state and commit every change. States: WORKING: <version> when you start a prompt. BLOCKED: <what you need, one line> when you are blocked and need something from Freet or Luis. DONE: <version> commit <hash> when you finish and publish a prompt. OK when idle. A watcher reads this file every 5 minutes and wakes Freet on BLOCKED or DONE. Keep every other line unchanged. No game code, no secrets, no personal information in this repo, ever.
